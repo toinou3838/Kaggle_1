@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
+
+# Project outputs
+outputs/figures/
+outputs/metrics/
+outputs/models/
+outputs/submissions/
+outputs/.cache/
+outputs/.matplotlib/
+
+# Optional large local archives
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
